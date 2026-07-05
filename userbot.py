@@ -1,8 +1,8 @@
 from telethon import TelegramClient, events
 
 # Telegram API ma'lumotlaringiz
-api_id = 37543024
-api_hash = "f2d08efbe13188958338cda784899b7d"
+api_id = 12345678
+api_hash = "YOUR_API_HASH"
 
 client = TelegramClient("userbot", api_id, api_hash)
 
